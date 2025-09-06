@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Básico de Seguridad con Armas de Fuego</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .presentation-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .slide {
+            background: white;
+            margin: 20px 0;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            display: none;
+            min-height: 600px;
+            position: relative;
+        }
+
+        .slide.active {
+            display: block;
+        }
+
+        .slide h1 {
+            color: #1e3c72;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #2a5298;
+            padding-bottom: 15px;
+        }
+
+        .slide h2 {
+            color: #2a5298;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .slide h3 {
+            color: #1e3c72;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .safety-rules {
+            background: #ff4444;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .safety-rules h3 {
+            color: white;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .rule {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .law-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #2a5298;
+            margin: 20px 0;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .fundamentals-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .fundamental-item {
+            background: linear-gradient(135deg, #2a5298, #1e3c72);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .navigation {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .nav-btn {
+            background: #2a5298;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-btn:hover {
+            background: #1e3c72;
+            transform: translateY(-2px);
+        }
+
+        .nav-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .slide-counter {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            background: #2a5298;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .logo-section {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .warning-box h4 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+
+        .mira:hover {
+            transform: scale(3);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="presentation-container">
+        <!-- Slide 1: Portada -->
+        <div class="slide active">
+            <div class="slide-counter">1/12</div>
+            <h1>CURSO BÁSICO DE SEGURIDAD CON ARMAS DE FUEGO</h1>
+            <div class="logo-section">
+                <img src="./assets/img/logo.png" alt="" style="max-width: 300px; height: auto; margin-bottom: 5px;">
+                <!-- <div style="background: linear-gradient(135deg, #1e3c72, #2a5298); color: white; padding: 40px; border-radius: 50%; width: 200px; height: 200px; margin: 0 auto; display: flex; align-items: center; justify-content: center; font-size: 1.5em; font-weight: bold; text-align: center;">
+                    E-WOLF<br>PISTOL CLASS<br>FIREARMS SAFETY TRAINING
+                </div> -->
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <h3>Entrenamiento Fundamental en Seguridad y Manejo Responsable</h3>
+                <p style="font-size: 1.2em; margin-top: 20px; color: #666;">Connecticut, Estados Unidos</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Normas de Seguridad NRA -->
+        <div class="slide">
+            <div class="slide-counter">2/12</div>
+            <h2>Normas Fundamentales de Seguridad</h2>
+            <div class="safety-rules">
+                <h3>🔴 NORMAS DE LA NRA PARA EL MANEJO SEGURO DE ARMAS</h3>
+                <div class="rule">
+                    1. SIEMPRE: Mantén el arma apuntada en una dirección segura
+                </div>
+                <div class="rule">
+                    2. SIEMPRE: Mantén tu dedo fuera del gatillo hasta que estés listo para disparar
+                </div>
+                <div class="rule">
+                    3. SIEMPRE: Mantén el arma descargada hasta que estés listo para usarla
+                </div>
+            </div>
+            <div class="warning-box">
+                <h4>⚠️ IMPORTANTE</h4>
+                <p>Estas tres reglas fundamentales NUNCA deben ser violadas. Son la base de toda manipulación segura de
+                    armas de fuego.</p>
+            </div>
+        </div>
+
+        <!-- Slide 3: Posición Correcta del Dedo -->
+        <div class="slide">
+            <div class="slide-counter">3/12</div>
+            <h2>Posición Segura del Dedo en el Gatillo</h2>
+            <div class="two-column">
+                <div>
+                    <h3>Regla Fundamental:</h3>
+                    <p style="font-size: 1.2em; margin: 20px 0;">Con la pistola apuntando en una dirección segura, el
+                        dedo índice debe colocarse a lo largo del marco de la pistola, por encima y lejos del protector
+                        del gatillo.</p>
+                    <div
+                        style="background: #d4edda; padding: 15px; border-radius: 8px; border-left: 4px solid #28a745;">
+                        <strong>✅ CORRECTO:</strong> Dedo fuera del guardamonte
+                    </div>
+                    <div
+                        style="background: #f8d7da; padding: 15px; border-radius: 8px; border-left: 4px solid #dc3545; margin-top: 10px;">
+                        <strong>❌ INCORRECTO:</strong> Dedo en el gatillo
+                    </div>
+                </div>
+                <div class="image-container">
+                    <p style="font-size: 1.1em; font-weight: bold; margin-bottom: 15px;">Ejemplo Visual:</p>
+                    <!-- <p style="color: #28a745; font-weight: bold;">✅ Posición Segura vs ❌ Posición Peligrosa</p> -->
+                    <img src="./assets/img/safety.png" alt=""
+                        style="max-width: 300px; height: auto; margin-bottom: 5px;">
+                    <img src="./assets/img/correct.png" alt=""
+                        style="max-width: 300px; height: auto; margin-bottom: 5px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Leyes de Connecticut -->
+        <div class="slide">
+            <div class="slide-counter">4/12</div>
+            <h2>Leyes de Armas de Fuego en Connecticut</h2>
+            <div class="law-section">
+                <h3>📋 Puntos Clave de la Legislación:</h3>
+                <ul>
+                    <li><strong>Porte Oculto:</strong> Se requiere un permiso válido para llevar armas de fuego ocultas
+                        en público</li>
+                    <li><strong>Porte Abierto:</strong> Prohibido - Connecticut no permite el porte abierto</li>
+                    <li><strong>Restricciones de Venta:</strong> Máximo 3 pistolas por persona en 30 días</li>
+                    <li><strong>Almacenamiento Seguro:</strong> Normas reforzadas para el almacenamiento</li>
+                    <li><strong>Armas Prohibidas:</strong> Prohibición ampliada de armas semiautomáticas (ej: AR-15)
+                    </li>
+                    <li><strong>Ley de Alerta Roja:</strong> Permite retirar armas de personas consideradas peligrosas
+                    </li>
+                </ul>
+            </div>
+            <div class="warning-box">
+                <h4>⚖️ Multas por Portación Ilegal</h4>
+                <p><strong>Delito menor clase A:</strong> Hasta 1 año de cárcel + multa de hasta $4,000 o ambos</p>
+            </div>
+        </div>
+
+        <!-- Slide 5: Derechos Constitucionales -->
+        <div class="slide">
+            <div class="slide-counter">5/12</div>
+            <h2>Fundamentos Constitucionales</h2>
+            <div class="two-column">
+                <div>
+                    <h3>🇺🇸 Segunda Enmienda</h3>
+                    <div
+                        style="background: #e7f3ff; padding: 20px; border-radius: 10px; border-left: 4px solid #0066cc;">
+                        <p style="font-style: italic; font-size: 1.1em;">
+                            "Por ser necesaria para la seguridad de un Estado libre una milicia bien regulada, no se
+                            restringirá el derecho del pueblo a poseer y portar armas."
+                        </p>
+                        <p style="margin-top: 15px; font-weight: bold;">Ratificada: 15 de diciembre de 1791</p>
+                    </div>
+                </div>
+                <div>
+                    <h3>🛡️ Cuarta Enmienda</h3>
+                    <div
+                        style="background: #fff5e6; padding: 20px; border-radius: 10px; border-left: 4px solid #ff9900;">
+                        <p><strong>Protege contra:</strong></p>
+                        <ul>
+                            <li>Registros e incautaciones irrazonables</li>
+                            <li>Búsquedas sin orden judicial</li>
+                            <li>Confiscaciones sin causa probable</li>
+                        </ul>
+                        <p style="margin-top: 15px;"><strong>Requiere:</strong> Orden judicial específica basada en
+                            causa probable</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Razones Legítimas -->
+        <div class="slide">
+            <div class="slide-counter">6/12</div>
+            <h2>Razones Legítimas para Poseer un Arma</h2>
+            <div class="fundamentals-grid">
+                <div class="fundamental-item">
+                    🎯<br><strong>Tiro Recreativo</strong>
+                </div>
+                <div class="fundamental-item">
+                    🏆<br><strong>Tiro Competitivo</strong>
+                </div>
+                <div class="fundamental-item">
+                    🦌<br><strong>Caza</strong>
+                </div>
+                <div class="fundamental-item">
+                    🛡️<br><strong>Protección Personal y Familiar</strong>
+                </div>
+                <div class="fundamental-item">
+                    🏛️<br><strong>Colección</strong>
+                </div>
+                <div class="fundamental-item">
+                    📜<br><strong>Ejercer Derecho Constitucional</strong>
+                </div>
+            </div>
+            <div class="law-section">
+                <h3>Límites Legales para Civiles:</h3>
+                <p>• <strong>Uso doméstico:</strong> Una persona civil puede poseer y registrar un arma permitida para
+                    protección del hogar</p>
+                <p>• <strong>Deportistas:</strong> Derecho a registrar hasta 9 armas con características permitidas por
+                    ley</p>
+            </div>
+        </div>
+
+        <!-- Slide 7: Responsabilidades -->
+        <div class="slide">
+            <div class="slide-counter">7/12</div>
+            <h2>Responsabilidad del Propietario</h2>
+            <div
+                style="background: linear-gradient(135deg, #ff6b6b, #ee5a24); color: white; padding: 30px; border-radius: 15px; margin: 20px 0;">
+                <h3 style="color: white; text-align: center; margin-bottom: 20px;">⚠️ CON DERECHOS VIENEN
+                    RESPONSABILIDADES</h3>
+                <div style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 10px 0;">
+                    <strong>Almacenamiento Seguro:</strong> Operar y mantener armas de forma segura
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 10px 0;">
+                    <strong>Control de Acceso:</strong> Prevenir acceso de personas no autorizadas
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 10px 0;">
+                    <strong>Conocimiento Legal:</strong> Conocer y obedecer todas las leyes aplicables
+                </div>
+            </div>
+            <div class="warning-box">
+                <h4>🎯 Recordatorio Fundamental</h4>
+                <p><strong>Las armas no son seguras ni inseguras por sí mismas.</strong> La seguridad depende
+                    completamente del conocimiento y práctica responsable del propietario.</p>
+            </div>
+        </div>
+
+        <!-- Slide 8: Tipos de Pistolas -->
+        <div class="slide">
+            <div class="slide-counter">8/12</div>
+            <h2>Tipos Comunes de Acción de Pistola</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin: 30px 0;">
+                <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+                    <h3 style="color: #2a5298;">Revólver de Doble Acción</h3>
+                    <p style="margin: 15px 0;">Disparo mediante presión completa del gatillo</p>
+                    <img class="mira" src="./assets/img/double-action.png" alt=""
+                        style="max-width: 200px; height: auto; margin-bottom: 2px;">
+                </div>
+                <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+                    <h3 style="color: #2a5298;">Revólver de Acción Simple</h3>
+                    <p style="margin: 15px 0;">Requiere amartillar manualmente antes del disparo</p>
+                    <img class="mira" src="./assets/img/single-action.png" alt=""
+                        style="max-width: 200px; height: auto; margin-bottom: 2px;">
+                </div>
+                <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+                    <h3 style="color: #2a5298;">Pistola Semiautomática</h3>
+                    <p style="margin: 15px 0;">Recarga automáticamente después de cada disparo</p>
+                    <img class="mira" src="./assets/img/glock.png" alt=""
+                        style="max-width: 200px; height: auto; margin-bottom: 2px;">
+                </div>
+            </div>
+            <div class="law-section">
+                <h3>Características Importantes:</h3>
+                <p>Cada tipo de pistola tiene mecanismos de funcionamiento diferentes que requieren técnicas específicas
+                    de manejo seguro. Es fundamental entender el tipo de arma que se está manipulando.</p>
+            </div>
+        </div>
+
+        <!-- Slide 9: Fundamentos de Tiro -->
+        <div class="slide">
+            <div class="slide-counter">9/12</div>
+            <div>
+                <h2>Los 5 Fundamentos del Tiro Preciso</h2>
+                <div style="text-align: center; margin: 20px 0;">
+                    <div
+                        style="background: #1e3c72; color: white; padding: 15px; border-radius: 10px; margin: 20px 0; font-size: 1.2em; font-weight: bold;">
+                        ESTOS CINCO FUNDAMENTOS DEBEN IMPLEMENTARSE EN CADA DISPARO
+                    </div>
+                </div>
+                <div class="fundamentals-grid">
+                    <div class="fundamental-item">
+                        🎯<br><strong>1. APUNTAR</strong><br>Alineación correcta de miras
+                    </div>
+                    <div class="fundamental-item">
+                        🫁<br><strong>2. CONTROL DE RESPIRACIÓN</strong><br>Respiración natural y pausa
+                    </div>
+                    <div class="fundamental-item">
+                        ✊<br><strong>3. CONTROL DE PRESIÓN</strong><br>Agarre firme y consistente
+                    </div>
+                    <div class="fundamental-item">
+                        👆<br><strong>4. CONTROL DEL GATILLO</strong><br>Presión suave y directa
+                    </div>
+                    <div class="fundamental-item">
+                        👀<br><strong>5. SEGUIMIENTO</strong><br>Mantener posición tras disparo
+                    </div>
+                </div>
+            </div>
+             <div>
+                <h2>Angulos de la Mira</h2>
+                <div class="fundamentals-grid">
+                    <div class="fundamental-item">                    
+                        <img class="mira" src="./assets/img/right.png" alt="" style="max-width: 100px; height: auto; margin-bottom: 1px;">
+                    </div>
+                    <div class="fundamental-item">
+                        <img class="mira" src="./assets/img/left.png" alt="" style="max-width: 100px; height: auto; margin-bottom: 1px;">
+                    </div>
+                    <div class="fundamental-item">
+                        <img class="mira" src="./assets/img/center.png" alt="" style="max-width: 100px; height: auto; margin-bottom: 1px;" >
+                    </div>
+                    <div class="fundamental-item">
+                        <img class="mira" src="./assets/img/centeroff.png" alt="" style="max-width: 100px; height: auto; margin-bottom: 1px;">
+                    </div>
+                    <div class="fundamental-item">
+                        <img class="mira" src="./assets/img/correct-position.png" alt="" style="max-width: 100px; height: auto; margin-bottom: 1px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Posición de Tiro -->
+        <div class="slide">
+            <div class="slide-counter">10/12</div>
+            <h2>Posición Básica para Tiro en Polígono</h2>
+            <div class="two-column">
+                <div>
+                    <h3>✅ Posición Correcta:</h3>
+                    <ul style="font-size: 1.1em;">
+                        <li>Pistola sostenida con agarre adecuado</li>
+                        <li>Pies separados al ancho de hombros</li>
+                        <li>Peso distribuido uniformemente</li>
+                        <li>Piernas rectas</li>
+                        <li>Espalda recta o ligeramente inclinada</li>
+                        <li>Cabeza erecta</li>
+                        <li>Brazos completamente extendidos</li>
+                        <li>Pistola a la altura de los ojos</li>
+                        <li>Tirador relajado y cómodo</li>
+                    </ul>
+                </div>
+                <div>
+                    <div style="background: #e8f4fd; padding: 20px; border-radius: 10px; text-align: center;">
+                        <h4 style="color: #2a5298; margin-bottom: 15px;">Postura Fundamental</h4>
+                        <p>La posición básica proporciona estabilidad y control, elementos esenciales para un tiro
+                            seguro y preciso.</p>
+                        <div style="margin-top: 20px; padding: 15px; background: white; border-radius: 8px;">
+                            <strong>Recuerda:</strong> La consistencia en la postura es clave para desarrollar
+                            precisión.
+                        </div>
+                        <img class="mira" src="./assets/img/standing-2.png" alt=""
+                            style="max-width: 300px; height: auto; margin-bottom: 1px;">
+                        <br>
+                        <img class="mira" src="./assets/img/stand-animated.jpg" alt=""
+                            style="max-width: 300px; height: auto; margin-bottom: 1px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Almacenamiento -->
+        <div class="slide">
+            <div class="slide-counter">11/12</div>
+            <h2>Almacenamiento Seguro</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <div>
+                    <h3>🔒 Almacenamiento de Pistolas:</h3>
+                    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin: 15px 0;">
+                        <ul>
+                            <li>Fuera del alcance de personas no autorizadas</li>
+                            <li>Separadas de las municiones</li>
+                            <li>En lugar fresco y seco</li>
+                            <li>En caja fuerte o con cerradura de gatillo</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <h3>📦 Almacenamiento de Municiones:</h3>
+                    <div style="background: #fff3cd; padding: 20px; border-radius: 10px; margin: 15px 0;">
+                        <ul>
+                            <li>Lugar fresco y seco</li>
+                            <li>En caja original de fábrica</li>
+                            <li>Lejos del acceso de niños</li>
+                            <li>Protegida de agua y químicos</li>
+                            <li>Limpiar huellas para evitar corrosión</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="safety-rules" style="margin-top: 30px;">
+                <h3>⚠️ LEY DE CONNECTICUT</h3>
+                <p style="text-align: center; font-size: 1.2em;">El almacenamiento inadecuado de armas de fuego puede
+                    resultar en responsabilidad legal, especialmente si menores obtienen acceso.</p>
+            </div>
+        </div>
+
+        <!-- Slide 12: Conclusión -->
+        <div class="slide">
+            <div class="slide-counter">12/12</div>
+            <h1>Conclusión del Curso</h1>
+            <div style="text-align: center; margin: 40px 0;">
+                <div
+                    style="background: linear-gradient(135deg, #28a745, #20c997); color: white; padding: 30px; border-radius: 15px; margin: 20px 0;">
+                    <h2 style="color: white; margin-bottom: 20px;">🎓 Has Completado el Curso Básico</h2>
+                    <p style="font-size: 1.2em;">Seguridad con Armas de Fuego</p>
+                </div>
+            </div>
+
+            <div style="background: #f8f9fa; padding: 30px; border-radius: 15px; margin: 30px 0;">
+                <h3 style="text-align: center; color: #1e3c72; margin-bottom: 20px;">Recordatorios Finales:</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div>
+                        <h4 style="color: #dc3545;">🔴 Nunca Olvides:</h4>
+                        <ul>
+                            <li>Las 3 reglas fundamentales de seguridad</li>
+                            <li>Dedo fuera del gatillo</li>
+                            <li>Dirección segura siempre</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: #2a5298;">📚 Continúa Aprendiendo:</h4>
+                        <ul>
+                            <li>Practica regularmente en polígono</li>
+                            <li>Mantente actualizado en leyes</li>
+                            <li>Busca entrenamiento avanzado</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="font-size: 1.3em; font-weight: bold; color: #1e3c72;">
+                    La seguridad es responsabilidad de TODOS
+                </p>
+                <p style="font-size: 1.1em; margin-top: 15px; color: #666;">
+                    Mantén siempre los más altos estándares de seguridad
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="navigation">
+        <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)">◀ Anterior</button>
+        <button class="nav-btn" id="nextBtn" onclick="changeSlide(1)">Siguiente ▶</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+
+            // Update navigation buttons
+            document.getElementById('prevBtn').disabled = currentSlide === 0;
+            document.getElementById('nextBtn').disabled = currentSlide === totalSlides - 1;
+        }
+
+        function changeSlide(n) {
+            if (currentSlide + n >= 0 && currentSlide + n < totalSlides) {
+                showSlide(currentSlide + n);
+            }
+        }
+
+        // Initialize
+        showSlide(0);
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowLeft') changeSlide(-1);
+            if (e.key === 'ArrowRight') changeSlide(1);
+        });
+    </script>
+</body>
+
+</html>
